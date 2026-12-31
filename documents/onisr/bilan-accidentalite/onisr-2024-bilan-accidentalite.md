@@ -16,6 +16,11 @@ reutilisation:
   regime: information-publique
   licence: etalab-2.0
 errata:
+  - page: 158
+    tableau: p158-t119
+    imprime: "256"
+    correct: "263"
+    motif: "256 est le nombre de tués sur autoroute en 2010 ; l'évolution 2019-2024 imprimée (- 9 %, soit - 1,9 % par an) part de 263, valeur 2019 du bilan 2025 et du recueil de données annuelles 2019"
   - page: 20
     tableau: p020-t417
     cellule: [Hommes, "Nombre estimés en 2024"]

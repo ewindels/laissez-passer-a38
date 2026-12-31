@@ -4758,7 +4758,7 @@ p157-t278	9:5	5
 p158-t119	*			grandeur:tues reseau-routier:autoroute statut:realisation territoire:france-metropolitaine
 p158-t119	0:0	239		exercice:2024 unite:personne
 p158-t119	0:1	269		exercice:2023 unite:personne
-p158-t119	0:2	256		exercice:2019 unite:personne
+p158-t119	0:2	263		exercice:2019 unite:personne
 p158-t119	0:3	-11		calcul:evolution exercice:2024
 p158-t119	0:4	-9		calcul:evolution periode:2019-2024
 p158-t148	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine

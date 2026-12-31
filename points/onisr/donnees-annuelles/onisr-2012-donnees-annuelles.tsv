@@ -1,0 +1,200 @@
+lieu	position	valeur	facteur	tags
+p053-t005	*			exercice:2012 statut:realisation territoire:france-metropolitaine
+p053-t005	*:1			grandeur:accidents-corporels unite:nombre
+p053-t005	*:2			accident:mortel grandeur:accidents-corporels unite:nombre
+p053-t005	*:3			accident:grave grandeur:accidents-corporels unite:nombre
+p053-t005	*:4			grandeur:tues unite:personne
+p053-t005	*:5			grandeur:blesses-hospitalises unite:personne
+p053-t005	*:6			grandeur:blesses-legers unite:personne
+p053-t005	*:7			grandeur:blesses unite:personne
+p053-t005	1:*			chaussee:chaussees-separees reseau-routier:milieu-urbain
+p053-t005	2:*			chaussee:chaussee-simple reseau-routier:milieu-urbain
+p053-t005	3:*			chaussee:chaussee-simple-a-1-voie reseau-routier:milieu-urbain
+p053-t005	4:*			chaussee:chaussee-simple-a-2-voies reseau-routier:milieu-urbain
+p053-t005	5:*			chaussee:chaussee-simple-a-3-voies reseau-routier:milieu-urbain
+p053-t005	6:*			chaussee:chaussee-simple-a-4-voies-et-plus reseau-routier:milieu-urbain
+p053-t005	7:*			chaussee:indeterminee reseau-routier:milieu-urbain
+p053-t005	8:*			reseau-routier:milieu-urbain
+p053-t005	10:*			chaussee:chaussees-separees reseau-routier:rase-campagne
+p053-t005	11:*			chaussee:chaussee-simple reseau-routier:rase-campagne
+p053-t005	12:*			chaussee:chaussee-simple-a-1-voie reseau-routier:rase-campagne
+p053-t005	13:*			chaussee:chaussee-simple-a-2-voies reseau-routier:rase-campagne
+p053-t005	14:*			chaussee:chaussee-simple-a-3-voies reseau-routier:rase-campagne
+p053-t005	15:*			chaussee:chaussee-simple-a-4-voies-et-plus reseau-routier:rase-campagne
+p053-t005	16:*			chaussee:indeterminee reseau-routier:rase-campagne
+p053-t005	17:*			reseau-routier:rase-campagne
+p053-t005	19:*			chaussee:chaussees-separees
+p053-t005	20:*			chaussee:chaussee-simple
+p053-t005	21:*			chaussee:chaussee-simple-a-1-voie
+p053-t005	22:*			chaussee:chaussee-simple-a-2-voies
+p053-t005	23:*			chaussee:chaussee-simple-a-3-voies
+p053-t005	24:*			chaussee:chaussee-simple-a-4-voies-et-plus
+p053-t005	25:*			chaussee:indeterminee
+p053-t005	1:1	3567		
+p053-t005	1:2	84		
+p053-t005	1:3	1101		
+p053-t005	1:4	90		
+p053-t005	1:5	1156		
+p053-t005	1:6	3284		
+p053-t005	1:7	4440		
+p053-t005	2:1	33288		
+p053-t005	2:2	747		
+p053-t005	2:3	10615		
+p053-t005	2:4	784		
+p053-t005	2:5	10948		
+p053-t005	2:6	28901		
+p053-t005	2:7	39849		
+p053-t005	3:1	5917		
+p053-t005	3:2	83		
+p053-t005	3:3	1624		
+p053-t005	3:4	85		
+p053-t005	3:5	1668		
+p053-t005	3:6	5191		
+p053-t005	3:7	6859		
+p053-t005	4:1	21363		
+p053-t005	4:2	577		
+p053-t005	4:3	7613		
+p053-t005	4:4	610		
+p053-t005	4:5	7855		
+p053-t005	4:6	17898		
+p053-t005	4:7	25753		
+p053-t005	5:1	2598		
+p053-t005	5:2	37		
+p053-t005	5:3	665		
+p053-t005	5:4	37		
+p053-t005	5:5	690		
+p053-t005	5:6	2421		
+p053-t005	5:7	3111		
+p053-t005	6:1	3410		
+p053-t005	6:2	50		
+p053-t005	6:3	713		
+p053-t005	6:4	52		
+p053-t005	6:5	735		
+p053-t005	6:6	3391		
+p053-t005	6:7	4126		
+p053-t005	7:1	5599		
+p053-t005	7:2	148		
+p053-t005	7:3	2182		
+p053-t005	7:4	153		
+p053-t005	7:5	2266		
+p053-t005	7:6	4285		
+p053-t005	7:7	6551		
+p053-t005	8:1	42454		
+p053-t005	8:2	979		
+p053-t005	8:3	13898		
+p053-t005	8:4	1027		
+p053-t005	8:5	14370		
+p053-t005	8:6	36470		
+p053-t005	8:7	50840		
+p053-t005	10:1	4430		
+p053-t005	10:2	324		
+p053-t005	10:3	1773		
+p053-t005	10:4	356		
+p053-t005	10:5	1977		
+p053-t005	10:6	4165		
+p053-t005	10:7	6142		
+p053-t005	11:1	10870		
+p053-t005	11:2	1691		
+p053-t005	11:3	7823		
+p053-t005	11:4	1848		
+p053-t005	11:5	8465		
+p053-t005	11:6	6714		
+p053-t005	11:7	15179		
+p053-t005	12:1	856		
+p053-t005	12:2	88		
+p053-t005	12:3	555		
+p053-t005	12:4	91		
+p053-t005	12:5	593		
+p053-t005	12:6	538		
+p053-t005	12:7	1131		
+p053-t005	13:1	8811		
+p053-t005	13:2	1507		
+p053-t005	13:3	6756		
+p053-t005	13:4	1645		
+p053-t005	13:5	7286		
+p053-t005	13:6	5046		
+p053-t005	13:7	12332		
+p053-t005	14:1	861		
+p053-t005	14:2	85		
+p053-t005	14:3	403		
+p053-t005	14:4	101		
+p053-t005	14:5	467		
+p053-t005	14:6	779		
+p053-t005	14:7	1246		
+p053-t005	15:1	342		
+p053-t005	15:2	11		
+p053-t005	15:3	109		
+p053-t005	15:4	11		
+p053-t005	15:5	119		
+p053-t005	15:6	351		
+p053-t005	15:7	470		
+p053-t005	16:1	2683		
+p053-t005	16:2	392		
+p053-t005	16:3	2131		
+p053-t005	16:4	422		
+p053-t005	16:5	2330		
+p053-t005	16:6	1360		
+p053-t005	16:7	3690		
+p053-t005	17:1	17983		
+p053-t005	17:2	2407		
+p053-t005	17:3	11727		
+p053-t005	17:4	2626		
+p053-t005	17:5	12772		
+p053-t005	17:6	12239		
+p053-t005	17:7	25011		
+p053-t005	19:1	7997		
+p053-t005	19:2	408		
+p053-t005	19:3	2874		
+p053-t005	19:4	446		
+p053-t005	19:5	3133		
+p053-t005	19:6	7449		
+p053-t005	19:7	10582		
+p053-t005	20:1	44158		
+p053-t005	20:2	2438		
+p053-t005	20:3	18438		
+p053-t005	20:4	2632		
+p053-t005	20:5	19413		
+p053-t005	20:6	35615		
+p053-t005	20:7	55028		
+p053-t005	21:1	6773		
+p053-t005	21:2	171		
+p053-t005	21:3	2179		
+p053-t005	21:4	176		
+p053-t005	21:5	2261		
+p053-t005	21:6	5729		
+p053-t005	21:7	7990		
+p053-t005	22:1	30174		
+p053-t005	22:2	2084		
+p053-t005	22:3	14369		
+p053-t005	22:4	2255		
+p053-t005	22:5	15141		
+p053-t005	22:6	22944		
+p053-t005	22:7	38085		
+p053-t005	23:1	3459		
+p053-t005	23:2	122		
+p053-t005	23:3	1068		
+p053-t005	23:4	138		
+p053-t005	23:5	1157		
+p053-t005	23:6	3200		
+p053-t005	23:7	4357		
+p053-t005	24:1	3752		
+p053-t005	24:2	61		
+p053-t005	24:3	822		
+p053-t005	24:4	63		
+p053-t005	24:5	854		
+p053-t005	24:6	3742		
+p053-t005	24:7	4596		
+p053-t005	25:1	8282		
+p053-t005	25:2	540		
+p053-t005	25:3	4313		
+p053-t005	25:4	575		
+p053-t005	25:5	4596		
+p053-t005	25:6	5645		
+p053-t005	25:7	10241		
+p053-t005	26:1	60437		
+p053-t005	26:2	3386		
+p053-t005	26:3	25625		
+p053-t005	26:4	3653		
+p053-t005	26:5	27142		
+p053-t005	26:6	48709		
+p053-t005	26:7	75851		
