@@ -1,5 +1,5 @@
 lieu	position	valeur	facteur	tags
-p006-t005	*			grandeur:mis-en-cause infraction:usage-de-stupefiants statut:realisation unite:nombre
+p006-t005	*			edition:2026 grandeur:mis-en-cause infraction:usage-de-stupefiants publication:rapport statut:realisation unite:nombre
 p006-t005	*:1			age:18-et-plus
 p006-t005	*:2			age:18-et-plus dispositif:amende-forfaitaire-delictuelle
 p006-t005	*:3			age:18-et-plus dispositif:hors-amende-forfaitaire-delictuelle

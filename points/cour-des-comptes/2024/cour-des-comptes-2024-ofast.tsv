@@ -1,5 +1,5 @@
 lieu	position	valeur	facteur	tags
-p068-f02	*			dispositif:amende-forfaitaire-delictuelle grandeur:mis-en-cause infraction:usage-de-stupefiants statut:realisation unite:nombre
+p068-f02	*			dispositif:amende-forfaitaire-delictuelle edition:2024 grandeur:mis-en-cause infraction:usage-de-stupefiants publication:rapport statut:realisation unite:nombre
 p068-f02	*:1			exercice:2020
 p068-f02	*:2			exercice:2021
 p068-f02	*:3			exercice:2022
