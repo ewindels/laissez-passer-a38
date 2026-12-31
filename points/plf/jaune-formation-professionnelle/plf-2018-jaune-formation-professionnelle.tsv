@@ -1,0 +1,12 @@
+lieu	position	valeur	facteur	tags
+*	*			dispositif:compte-personnel-de-formation edition:2018 publication:plf statut:realisation
+p006	*			grandeur:dossiers mois:octobre periode:2015-2017 unite:nombre
+p006	; [1 121 080] dossiers de formation ont été validés	1121080		
+p006	dont [700 819] demandeurs d’emploi	700819		situation:inscrits-a-france-travail
+p006	et [420 261] salariés	420261		situation:non-inscrits-a-france-travail
+p022-t391	*			exercice:2015 grandeur:depense unite:euro
+p022-t391	6:5	267000000	1000000	financeur:opca-et-opco situation:non-inscrits-a-france-travail
+p022-t391	13:5	121000000	1000000	financeur:fpspp situation:inscrits-a-france-travail
+p091	*			financeur:opca-et-opco situation:non-inscrits-a-france-travail unite:nombre
+p091	font état de plus de [187 000] actions de formation ayant entraîné la mobilisation du CPF	187000		exercice:2016 grandeur:actions-de-formation-financees
+p091	progressant à [67 932] dossiers en décembre 2015	67932		exercice:2015 grandeur:dossiers

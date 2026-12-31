@@ -121,6 +121,12 @@ p020-t319	5:6	2.5		edition:2013 exercice:2013 indicateur:taux-de-retour-a-l-empl
 p020-t319	5:7	2.7		edition:2013 exercice:2014 indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes statut:objectif
 p020-t319	6:2	3.7		
 p020-t319	6:3	3.8		
+p023-t160	*			edition:2013 indicateur:taux-de-sortie-dans-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
+p023-t160	0:2	36.8		exercice:2010 statut:realisation
+p023-t160	0:3	37		exercice:2011 statut:realisation
+p023-t160	0:5	38.6		exercice:2012 statut:prevision
+p023-t160	0:6	40.2		exercice:2013 statut:prevision
+p023-t160	0:7	41.8		exercice:2014 statut:objectif
 p029-t254	*			budget:budget-general etape:plf exercice:2013 grandeur:ae unite:euro
 p029-t254	*:2			titre:t3
 p029-t254	*:3			titre:t6

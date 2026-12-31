@@ -367,3 +367,24 @@ valeurs:
     # par trimestre, en moyenne ; le RAP 2011 corrige l'intitulé, qui parlait des seules personnes isolées sans enfant
   taux-de-sortie-du-rsa-pour-depassement-de-ressources-personnes-isolees-sans-enfant:
     nom: "Taux de sortie du RSA pour dépassement de ressources, personnes isolées sans enfant (méthode du RAP 2010)"
+  taux-de-sortie-dans-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi:
+    nom: "Taux de sortie dans l'emploi durable six mois après une formation prescrite par Pôle emploi"
+    # enquête auprès des sortants de formation du mois de mars (convention tripartite 2012-2014)
+  taux-d-acces-a-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi:
+    nom: "Taux d'accès à l'emploi durable 6 mois après la fin d'une formation prescrite par Pôle emploi"
+    # données administratives : contrat à durée indéterminée ou de six mois et plus, ou création d'entreprise (convention 2015-2018) ;
+    # le PAP 2020 élargit le champ à toutes les formations, quel que soit le financeur
+  taux-d-acces-a-l-emploi-6-mois-apres-une-formation:
+    nom: "Taux d'accès à l'emploi 6 mois après la fin d'une formation prescrite par France Travail"
+    # toute embauche déclarée (DPAE), quelle que soit la durée du contrat ; toutes les formations sauf remise à niveau et remobilisation
+  taux-d-acces-a-l-emploi-6-mois-apres-une-formation-femmes:
+    nom: "Taux d'accès à l'emploi 6 mois après la fin d'une formation prescrite par France Travail, femmes"
+  taux-d-acces-a-l-emploi-6-mois-apres-une-formation-hommes:
+    nom: "Taux d'accès à l'emploi 6 mois après la fin d'une formation prescrite par France Travail, hommes"
+  taux-d-acces-a-l-emploi-6-mois-apres-une-formation-a-visee-emploi-direct:
+    nom: "Taux d'accès à l'emploi 6 mois après la fin d'une formation prescrite par France Travail, formations à visée « emploi direct »"
+    # au moins 78 heures d'emploi dans un mois (DSN) ou passage en catégorie C ou E ; depuis le PAP 2026
+  taux-d-acces-a-l-emploi-6-mois-apres-une-formation-a-visee-emploi-direct-femmes:
+    nom: "Taux d'accès à l'emploi 6 mois après la fin d'une formation prescrite par France Travail, formations à visée « emploi direct », femmes"
+  taux-d-acces-a-l-emploi-6-mois-apres-une-formation-a-visee-emploi-direct-hommes:
+    nom: "Taux d'accès à l'emploi 6 mois après la fin d'une formation prescrite par France Travail, formations à visée « emploi direct », hommes"

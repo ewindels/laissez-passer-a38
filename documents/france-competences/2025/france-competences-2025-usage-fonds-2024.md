@@ -2310,91 +2310,23 @@ Cependant, cette tendance masque des évolu tions  au sein de chaque famille d�
 
 préparant à une certification inscrite au RS et des actions d’accompagnement et de conseil dispensées aux créateurs ou repreneurs d’entreprise (Acre).
 
-###### 3. LA CROISSANCE PROGRESSIVE DES FORMATIONS PRÉPARANT À UN MÉTIER
+<!-- figure id=p036-f480 pages=36 -->
+- **Titre** : 3. LA CROISSANCE PROGRESSIVE DES FORMATIONS PRÉPARANT À UN MÉTIER ET AU PERMIS DE CONDUIRE Structure de la consommation CPF en 2021, 2022 et 2023
+- **Unité** : En %
 
-###### ET AU PERMIS DE CONDUIRE
+|  | 2021 | 2022 | 2023 |
+| --- | --- | --- | --- |
+| RS | 56 % | 46 % | 42 % |
+| RNCP | 12 % | 15 % | 20 % |
+| Permis de conduire | 16 % | 19 % | 25 % |
+| Acre | 10 % | 14 % | 5 % |
+| Bilan de compétences | 4 % | 5 % | 6 % |
+| VAE | 2 % | 1 % | 2 % |
 
-###### Structure de la consommation CPF en 2021, 2022 et 2023
-
-###### En %
-
-100
-
-2 % 2 %
-
-1 %
-
-###### VAE
-
-4 %
-
-5 %
-
-6 %
-
-###### Bilan de compétences
-
-90
-
-10 %
-
-5 %
-
-###### Acre
-
-14 %
-
-80
-
-16 %
-
-25 %
-
-###### Permis de conduire
-
-70
-
-19 %
-
-12 %
-
-60
-
-15 %
-
-###### RNCP
-
-20 %
-
-50
-
-40
-
-30
-
-56 %
-
-46 %
-
-20
-
-42 %
-
-###### RS
-
-10
-
-0
-
-2021 2023
-
-###### 2022
-
-###### Source : Rapports annuels de la CDC.
-
-###### Champ : Ensemble des dossiers validés, nets des annulations.
-
-###### Lecture : Les dossiers de formation visant une certification inscrite au RS constituent 42 % de la consommation du CPF en 2023, contre 56 % de celle de l’année 2021.
+- **Champ** : Ensemble des dossiers validés, nets des annulations.
+- **Lecture** : Les dossiers de formation visant une certification inscrite au RS constituent 42 % de la consommation du CPF en 2023, contre 56 % de celle de l’année 2021.
+- **Source** : Rapports annuels de la CDC.
+<!-- /figure -->
 
 \7.  Le RS recense les certifications attestant l’acquisition de compétences complémentaires pour un métier, transversales à diverses situations professionnelles ou nécessaires pour l’exercice d’une activité ou d’une fonction en application d’un texte (une convention internationale, une loi, un décret).
 

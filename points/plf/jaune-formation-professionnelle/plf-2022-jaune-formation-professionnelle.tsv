@@ -1,5 +1,24 @@
 lieu	position	valeur	facteur	tags
 *	*			statut:realisation
+p036-t131	*			dispositif:compte-personnel-de-formation edition:2022 financeur:opca-et-opco grandeur:depense publication:plf situation:non-inscrits-a-france-travail unite:euro
+p036-t131	7:1	740000000	1000000	exercice:2018
+p036-t131	7:2	637000000	1000000	exercice:2019
+p036-t131	7:3	1000000	1000000	exercice:2020
+p039-t134	*			dispositif:compte-personnel-de-formation edition:2022 financeur:caisse-des-depots grandeur:depense publication:plf unite:euro
+p039-t134	*:1			exercice:2018
+p039-t134	*:2			exercice:2019
+p039-t134	*:3			exercice:2020
+p039-t134	3:*			situation:inscrits-a-france-travail
+p039-t134	7:*			situation:non-inscrits-a-france-travail
+p039-t134	3:1	0	1000000	
+p039-t134	3:2	17000000	1000000	
+p039-t134	3:3	243000000	1000000	
+p039-t134	7:1	0	1000000	
+p039-t134	7:2	40000000	1000000	
+p039-t134	7:3	424000000	1000000	
+p119	*			dispositif:compte-personnel-de-formation edition:2022 grandeur:dossiers publication:plf unite:nombre
+p119	Ainsi 8 %des [536 077] dossiers CPF	536077		exercice:2019
+p119	quasiment doublé passant à [1 062 554]	1062554		exercice:2020
 p120-t113	*			periode:2019-2020
 p120-t113	*:1			dispositif:cpf-avant-mon-compte-formation
 p120-t113	*:2			dispositif:mon-compte-formation

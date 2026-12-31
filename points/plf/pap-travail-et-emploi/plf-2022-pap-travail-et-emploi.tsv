@@ -211,6 +211,23 @@ p026-t269	8:2	7.8
 p026-t269	8:3	7.2		
 p026-t269	8:4	6.7		
 p026-t269	8:5	7.4		
+p027-t538	*			point-de-vue:usager programme:p102 publication:plf unite:pourcentage
+p027-t538	*:2			edition:2022 exercice:2019 statut:realisation
+p027-t538	*:3			edition:2022 exercice:2020 statut:realisation
+p027-t538	*:5			edition:2022 exercice:2021 statut:prevision
+p027-t538	0:*			indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation
+p027-t538	1:*			indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation-femmes
+p027-t538	2:*			indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation-hommes
+p027-t538	0:2	56.8		
+p027-t538	0:3	50.1		
+p027-t538	0:4	54.5		edition:2021 exercice:2021 statut:prevision
+p027-t538	0:5	52		
+p027-t538	1:2	54.8		
+p027-t538	1:3	48.5		
+p027-t538	1:5	51		
+p027-t538	2:2	58.6		
+p027-t538	2:3	51.6		
+p027-t538	2:5	53		
 p035-t262	*			budget:budget-general etape:plf exercice:2022 grandeur:ae unite:euro
 p035-t262	*:1			titre:t3
 p035-t262	*:2			titre:t6

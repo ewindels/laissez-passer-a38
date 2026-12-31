@@ -1296,11 +1296,19 @@ Les formations inscrites au répertoire spécifique sont les plus sollicitées, 
 <!-- p. 58 -->
 <!-- entete-page: - 58 - -->
 
-Évolution du nombre d’utilisateurs par catégorie d’action éligible
+<!-- figure id=p058-f340 pages=58 -->
+- **Titre** : Évolution du nombre d’utilisateurs par catégorie d’action éligible
+- **Unité** : (en nombre de dossiers et en pourcentages)
 
-(en nombre de dossiers et en pourcentages)
+|  | 2020 › Nombre de dossiers | 2020 › % | 2021 › Nombre de dossiers | 2021 › % | 2022 › Nombre de dossiers | 2022 › % | 2023 › Nombre de dossiers | 2023 › % | 2024 › Nombre de dossiers | 2024 › % | 2025 › Nombre de dossiers | 2025 › % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 525 124 | 46,3 % | 1 006 393 | 42,8 % | 1 033 952 | 49,6 % | 620 193 | 42,9 % | 556 597 | 37,4 % | 595 468 | 44,5 % |
+| RNCP | 159 540 | 14,1 % | 286 255 | 12,2 % | 259 747 | 12,5 % | 288 355 | 19,9 % | 241 594 | 16,2 % | 232 986 | 17,4 % |
+| Autre | 448 867 | 39,6 % | 1 058 414 | 45,0 % | 791 688 | 38,0 % | 538 502 | 37,2 % | 689 442 | 46,3 % | 510 446 | 38,1 % |
+| Total | 1 133 531 |  | 2 351 062 |  | 2 085 387 |  | 1 447 050 |  | 1 487 633 |  | 1 338 900 |  |
 
-Source : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
+- **Source** : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
+<!-- /figure -->
 
 B. LE COÛT DU CPF DEMEURE ÉLEVÉ AU REGARD DE SON IMPACT SUR
 

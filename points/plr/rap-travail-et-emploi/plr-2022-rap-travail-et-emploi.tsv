@@ -323,6 +323,22 @@ p023-t171	7:5	13.6
 p023-t171	8:2	7.2		
 p023-t171	8:3	7.8		
 p023-t171	8:5	8.8		
+p024-t667	*			edition:2022 point-de-vue:usager programme:p102 publication:plr statut:realisation unite:pourcentage
+p024-t667	*:2			exercice:2020
+p024-t667	*:3			exercice:2021
+p024-t667	*:5			exercice:2022
+p024-t667	0:*			indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation
+p024-t667	1:*			indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation-femmes
+p024-t667	2:*			indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation-hommes
+p024-t667	0:2	50.1		
+p024-t667	0:3	56.9		
+p024-t667	0:5	57.1		
+p024-t667	1:2	48.5		
+p024-t667	1:3	54.6		
+p024-t667	1:5	55.1		
+p024-t667	2:2	51.5		
+p024-t667	2:3	59		
+p024-t667	2:5	59.2		
 p033-t263	*			budget:budget-general exercice:2022 grandeur:ae unite:euro
 p033-t263	*:2			titre:t3
 p033-t263	*:3			titre:t6

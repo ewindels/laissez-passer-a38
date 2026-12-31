@@ -178,3 +178,9 @@ valeurs:
     nom: "Formations d'ingénieurs"
   diplomes-des-metiers-d-art:
     nom: "Diplômes des métiers d'art"
+  certifiantes:
+    nom: "Formations certifiantes"
+    # inscrites au RNCP ou au répertoire spécifique
+  permis-de-conduire:
+    nom: "Permis de conduire"
+    # toutes catégories

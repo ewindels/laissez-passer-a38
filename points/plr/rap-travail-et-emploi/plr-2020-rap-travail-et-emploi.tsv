@@ -323,6 +323,11 @@ p030-t163	8:2	7.5		indicateur:taux-de-retour-a-l-emploi-des-femmes-donnees-admin
 p030-t163	8:3	7.8		indicateur:taux-de-retour-a-l-emploi-des-femmes-donnees-administratives
 p030-t163	8:5	6		indicateur:taux-de-retour-a-l-emploi-des-femmes-donnees-administratives
 p030-t163	8:7	4.5		indicateur:taux-de-retour-a-l-emploi-des-femmes-en-septembre
+p031-t580	*			edition:2020 point-de-vue:usager programme:p102 publication:plr unite:pourcentage
+p031-t580	0:2	33.2		exercice:2018 indicateur:taux-d-acces-a-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi statut:realisation
+p031-t580	0:3	34.6		exercice:2019 indicateur:taux-d-acces-a-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi statut:realisation
+p031-t580	0:5	56.6		exercice:2020 indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation statut:prevision
+p031-t580	0:6	49.5		exercice:2020 indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation statut:realisation
 p040-t262	*			budget:budget-general exercice:2020 grandeur:ae unite:euro
 p040-t262	*:2			titre:t3
 p040-t262	*:3			titre:t6

@@ -327,6 +327,12 @@ p025-t163	7:3	4
 p025-t163	7:4	3.6		
 p025-t163	7:5	3.6		
 p025-t163	7:7	4.5		
+p026-t569	*			edition:2019 indicateur:taux-d-acces-a-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi point-de-vue:usager programme:p102 unite:pourcentage
+p026-t569	0:2	29.6		exercice:2017 publication:plr statut:realisation
+p026-t569	0:3	33.2		exercice:2018 publication:plr statut:realisation
+p026-t569	0:4	28.3		exercice:2019 publication:plf statut:prevision
+p026-t569	0:5	33.7		exercice:2019 publication:plr statut:prevision
+p026-t569	0:6	34.6		exercice:2019 publication:plr statut:realisation
 p034-t262	*			budget:budget-general exercice:2019 grandeur:ae unite:euro
 p034-t262	*:2			titre:t3
 p034-t262	*:3			titre:t6

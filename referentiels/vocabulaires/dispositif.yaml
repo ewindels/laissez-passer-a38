@@ -836,3 +836,13 @@ valeurs:
   fipd-programme-s:
     nom: "Programme S (sécurisation) du FIPD"
     # vidéoprotection de voie publique, sécurisation des établissements scolaires, équipement des polices municipales
+  aide-individuelle-a-la-formation:
+    nom: "Aide individuelle à la formation (AIF)"
+  action-de-formation-conventionnee:
+    nom: "Action de formation conventionnée (AFC)"
+  preparation-operationnelle-a-l-emploi-individuelle:
+    nom: "Préparation opérationnelle à l'emploi individuelle (POEI)"
+  preparation-operationnelle-a-l-emploi-collective:
+    nom: "Préparation opérationnelle à l'emploi collective (POEC)"
+  action-de-formation-prealable-au-recrutement:
+    nom: "Action de formation préalable au recrutement (AFPR)"

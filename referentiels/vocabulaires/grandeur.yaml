@@ -721,3 +721,10 @@ valeurs:
     nom: "Émissions de CO2 induites par la consommation d'électricité et de chaleur"
   emissions-directes-et-induites-de-co2:
     nom: "Émissions de CO2 directes et induites par la consommation d'énergie"
+  actions-de-formation-financees:
+    nom: "Actions de formation financées"
+    # d'après les états statistiques et financiers des Opca et des Opco ; `dossiers` et `entrees-en-formation` viennent de la
+    # Caisse des dépôts
+  taux-d-acces-a-l-emploi-dans-les-6-mois-suivant-une-formation:
+    nom: "Taux d'accès à l'emploi dans les six mois suivant une formation"
+    # part des demandeurs d'emploi sortis de formation dans l'année qui accèdent à un emploi dans les six mois (France Travail)

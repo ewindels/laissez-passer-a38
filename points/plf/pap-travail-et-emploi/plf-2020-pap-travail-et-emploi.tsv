@@ -1,6 +1,5 @@
 lieu	position	valeur	facteur	tags
-*	*			mission:travail-et-emploi
-p015-t249	*			budget:budget-general unite:euro
+p015-t249	*			budget:budget-general mission:travail-et-emploi unite:euro
 p015-t249	*:1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p015-t249	*:2			etape:plf exercice:2020 grandeur:ae
 p015-t249	*:4			etape:lfi exercice:2019 grandeur:cp maquette:2020
@@ -144,12 +143,12 @@ p015-t249	27:1	13410433069
 p015-t249	27:2	13518727232		
 p015-t249	27:4	12450918883		
 p015-t249	27:5	12771593249		
-p017-t249	*			budget:budget-general unite:euro
+p017-t249	*			budget:budget-general mission:travail-et-emploi unite:euro
 p017-t249	15:1	13410433069		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p017-t249	15:2	13518727232		etape:plf exercice:2020 grandeur:ae
 p017-t249	15:4	12450918883		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p017-t249	15:5	12771593249		etape:plf exercice:2020 grandeur:cp
-p027-t264	*			point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
+p027-t264	*			mission:travail-et-emploi point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
 p027-t264	*:2			edition:2020 exercice:2017 statut:realisation
 p027-t264	*:3			edition:2020 exercice:2018 statut:realisation
 p027-t264	*:4			edition:2019 exercice:2019 statut:prevision
@@ -206,7 +205,13 @@ p027-t264	8:3	4.2
 p027-t264	8:4	3.6		
 p027-t264	8:5	3.6		
 p027-t264	8:7	4.5		
-p036-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae unite:euro
+p028-t445	*			indicateur:taux-d-acces-a-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi mission:travail-et-emploi point-de-vue:usager programme:p102 publication:plf unite:pourcentage
+p028-t445	0:2	29.6		edition:2020 exercice:2017 statut:realisation
+p028-t445	0:3	33.2		edition:2020 exercice:2018 statut:realisation
+p028-t445	0:4	28.3		edition:2019 exercice:2019 statut:prevision
+p028-t445	0:5	33.7		edition:2020 exercice:2019 statut:prevision
+p028-t445	0:7	28.3		edition:2020 exercice:2018 statut:objectif
+p036-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:travail-et-emploi unite:euro
 p036-t262	*:1			titre:t3
 p036-t262	*:2			titre:t6
 p036-t262	*:3			titre:t7
@@ -250,7 +255,7 @@ p036-t262	7:1	1335395785
 p036-t262	7:2	5028131916		
 p036-t262	7:3	7900000		
 p036-t262	7:4	6371427701		
-p036-t530	*			budget:budget-general etape:plf exercice:2020 grandeur:cp unite:euro
+p036-t530	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:travail-et-emploi unite:euro
 p036-t530	*:1			titre:t3
 p036-t530	*:2			titre:t6
 p036-t530	*:3			titre:t7
@@ -294,7 +299,7 @@ p036-t530	7:1	1335395785
 p036-t530	7:2	4995864648		
 p036-t530	7:3	7900000		
 p036-t530	7:4	6339160433		
-p037-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 unite:euro
+p037-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:travail-et-emploi unite:euro
 p037-t263	*:1			titre:t3
 p037-t263	*:2			titre:t6
 p037-t263	*:3			titre:t7
@@ -318,7 +323,7 @@ p037-t263	12:1	1472199351
 p037-t263	12:2	4801323292		
 p037-t263	12:3	3000000		
 p037-t263	12:4	6276522643		
-p037-t639	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 unite:euro
+p037-t639	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:travail-et-emploi unite:euro
 p037-t639	*:1			titre:t3
 p037-t639	*:2			titre:t6
 p037-t639	*:3			titre:t7
@@ -342,7 +347,7 @@ p037-t639	12:1	1472199351
 p037-t639	12:2	4964955167		
 p037-t639	12:3	3000000		
 p037-t639	12:4	6440154518		
-p041-t232	*			budget:budget-general etape:plf exercice:2020 unite:euro
+p041-t232	*			budget:budget-general etape:plf exercice:2020 mission:travail-et-emploi unite:euro
 p041-t232	*:1			grandeur:ae titre:t2
 p041-t232	*:2			grandeur:ae titre:hors-t2
 p041-t232	*:3			grandeur:ae
@@ -405,7 +410,10 @@ p041-t232	7:3	6371427701
 p041-t232	7:4	0		
 p041-t232	7:5	6339160433		
 p041-t232	7:6	6339160433		
-p089-t279	*			point-de-vue:citoyen programme:p103 publication:plf
+p080	*			dispositif:compte-personnel-de-formation edition:2020 grandeur:dossiers mois:aout periode:2015-2019 publication:plf statut:realisation unite:nombre
+p080	A fin août 2019, plus de [2,2] millions de dossiers CPF	2200000	1000000	
+p080	dont [1,1] million au bénéfice des demandeurs d’emploi	1100000	1000000	situation:inscrits-a-france-travail
+p089-t279	*			mission:travail-et-emploi point-de-vue:citoyen programme:p103 publication:plf
 p089-t279	*:3			edition:2020 exercice:2018 statut:realisation
 p089-t279	*:6			edition:2020 exercice:2020 statut:prevision
 p089-t279	*:7			edition:2020 exercice:2020 statut:objectif
@@ -420,7 +428,7 @@ p089-t279	1:4	70		edition:2019 exercice:2019 statut:prevision
 p089-t279	1:5	70		edition:2020 exercice:2019 statut:prevision
 p089-t279	1:6	71		
 p089-t279	1:7	71		
-p095-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae unite:euro
+p095-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:travail-et-emploi unite:euro
 p095-t262	*:1			titre:t3
 p095-t262	*:2			titre:t6
 p095-t262	0:*			action:p103-01
@@ -467,7 +475,7 @@ p095-t262	9:3	864898479
 p095-t262	10:1	114103650		
 p095-t262	10:2	6294200221		
 p095-t262	10:3	6408303871		
-p095-t634	*			budget:budget-general etape:plf exercice:2020 grandeur:cp unite:euro
+p095-t634	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:travail-et-emploi unite:euro
 p095-t634	*:1			titre:t3
 p095-t634	*:2			titre:t6
 p095-t634	0:*			action:p103-01
@@ -514,7 +522,7 @@ p095-t634	9:3	495715212
 p095-t634	10:1	114103650		
 p095-t634	10:2	5550734947		
 p095-t634	10:3	5664838597		
-p097-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 unite:euro
+p097-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:travail-et-emploi unite:euro
 p097-t263	*:1			titre:t3
 p097-t263	*:2			titre:t6
 p097-t263	0:*			action:p103-01
@@ -553,7 +561,7 @@ p097-t263	11:3	848669179
 p097-t263	12:1	7121650		
 p097-t263	12:2	6379571357		
 p097-t263	12:3	6386693007		
-p097-t702	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 unite:euro
+p097-t702	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:travail-et-emploi unite:euro
 p097-t702	*:1			titre:t3
 p097-t702	*:2			titre:t6
 p097-t702	0:*			action:p103-01
@@ -592,7 +600,7 @@ p097-t702	11:3	387707859
 p097-t702	12:1	7121650		
 p097-t702	12:2	5227007440		
 p097-t702	12:3	5234129090		
-p103-t232	*			budget:budget-general etape:plf exercice:2020 unite:euro
+p103-t232	*			budget:budget-general etape:plf exercice:2020 mission:travail-et-emploi unite:euro
 p103-t232	*:1			grandeur:ae titre:t2
 p103-t232	*:2			grandeur:ae titre:hors-t2
 p103-t232	*:3			grandeur:ae
@@ -676,7 +684,7 @@ p103-t232	10:3	6408303871
 p103-t232	10:4	0		
 p103-t232	10:5	5664838597		
 p103-t232	10:6	5664838597		
-p159-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae unite:euro
+p159-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:travail-et-emploi unite:euro
 p159-t262	*:1			titre:t3
 p159-t262	*:2			titre:t6
 p159-t262	0:*			action:p111-01
@@ -699,7 +707,7 @@ p159-t262	3:3	0
 p159-t262	4:1	43536888		
 p159-t262	4:2	26167603		
 p159-t262	4:3	69704491		
-p159-t416	*			budget:budget-general etape:plf exercice:2020 grandeur:cp unite:euro
+p159-t416	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:travail-et-emploi unite:euro
 p159-t416	*:1			titre:t3
 p159-t416	*:2			titre:t6
 p159-t416	0:*			action:p111-01
@@ -722,7 +730,7 @@ p159-t416	3:3	0
 p159-t416	4:1	39471659		
 p159-t416	4:2	59867603		
 p159-t416	4:3	99339262		
-p160-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 unite:euro
+p160-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:travail-et-emploi unite:euro
 p160-t263	*:1			titre:t3
 p160-t263	*:2			titre:t6
 p160-t263	0:*			action:p111-01
@@ -741,7 +749,7 @@ p160-t263	2:3	11742516
 p160-t263	3:1	28427516		
 p160-t263	3:2	28542000		
 p160-t263	3:3	56969516		
-p160-t403	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 unite:euro
+p160-t403	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:travail-et-emploi unite:euro
 p160-t403	*:1			titre:t3
 p160-t403	*:2			titre:t6
 p160-t403	0:*			action:p111-01
@@ -760,7 +768,7 @@ p160-t403	2:3	42461820
 p160-t403	3:1	25146820		
 p160-t403	3:2	62842000		
 p160-t403	3:3	87988820		
-p164-t232	*			budget:budget-general etape:plf exercice:2020 unite:euro
+p164-t232	*			budget:budget-general etape:plf exercice:2020 mission:travail-et-emploi unite:euro
 p164-t232	*:1			grandeur:ae titre:t2
 p164-t232	*:2			grandeur:ae titre:hors-t2
 p164-t232	*:3			grandeur:ae
@@ -802,7 +810,7 @@ p164-t232	4:3	69704491
 p164-t232	4:4	0		
 p164-t232	4:5	99339262		
 p164-t232	4:6	99339262		
-p192-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae unite:euro
+p192-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:travail-et-emploi unite:euro
 p192-t262	*:1			titre:t2
 p192-t262	*:2			titre:t3
 p192-t262	*:3			titre:t6
@@ -871,7 +879,7 @@ p192-t262	12:1	598952266
 p192-t262	12:2	70144514		
 p192-t262	12:3	194389		
 p192-t262	12:4	669291169		
-p192-t596	*			budget:budget-general etape:plf exercice:2020 grandeur:cp unite:euro
+p192-t596	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:travail-et-emploi unite:euro
 p192-t596	*:1			titre:t2
 p192-t596	*:2			titre:t3
 p192-t596	*:3			titre:t6
@@ -940,7 +948,7 @@ p192-t596	12:1	598952266
 p192-t596	12:2	69108302		
 p192-t596	12:3	194389		
 p192-t596	12:4	668254957		
-p194-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 unite:euro
+p194-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:travail-et-emploi unite:euro
 p194-t263	*:1			titre:t2
 p194-t263	*:2			titre:t3
 p194-t263	*:3			titre:t6
@@ -1009,7 +1017,7 @@ p194-t263	12:1	614456970
 p194-t263	12:2	75596544		
 p194-t263	12:3	194389		
 p194-t263	12:4	690247903		
-p194-t597	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 unite:euro
+p194-t597	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:travail-et-emploi unite:euro
 p194-t597	*:1			titre:t2
 p194-t597	*:2			titre:t3
 p194-t597	*:3			titre:t6
@@ -1078,7 +1086,7 @@ p194-t597	12:1	614456970
 p194-t597	12:2	73995096		
 p194-t597	12:3	194389		
 p194-t597	12:4	688646455		
-p197-t232	*			budget:budget-general etape:plf exercice:2020 unite:euro
+p197-t232	*			budget:budget-general etape:plf exercice:2020 mission:travail-et-emploi unite:euro
 p197-t232	*:1			grandeur:ae titre:t2
 p197-t232	*:2			grandeur:ae titre:hors-t2
 p197-t232	*:3			grandeur:ae

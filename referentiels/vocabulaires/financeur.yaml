@@ -35,3 +35,12 @@ valeurs:
     # de 2011 à 2015, puis un taux fixé par décret, en baisse jusqu'à la fin de la prise en charge en 2020
   autre-financeur:
     nom: "Autre financeur"
+  opca-et-opco:
+    nom: "Organismes paritaires collecteurs agréés (Opca), puis opérateurs de compétences (Opco)"
+  fpspp:
+    nom: "Fonds paritaire de sécurisation des parcours professionnels (FPSPP)"
+  caisse-des-depots:
+    nom: "Caisse des dépôts et consignations"
+    # gestionnaire de Mon compte formation, qui paie les organismes de formation depuis novembre 2019
+  non-renseigne:
+    nom: "Financeur non renseigné"

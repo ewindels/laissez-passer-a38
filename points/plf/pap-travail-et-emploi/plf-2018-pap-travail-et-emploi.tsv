@@ -183,6 +183,13 @@ p028-t250	7:2	3.3
 p028-t250	7:3	3.3		
 p028-t250	7:6	3.4		
 p028-t250	7:7	3.6		
+p029-t342	*			indicateur:taux-d-acces-a-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi point-de-vue:usager programme:p102 publication:plf unite:pourcentage
+p029-t342	0:2	28.1		edition:2018 exercice:2015 statut:realisation
+p029-t342	0:3	30.5		edition:2018 exercice:2016 statut:realisation
+p029-t342	0:4	29		edition:2017 exercice:2017 statut:prevision
+p029-t342	0:5	28.1		edition:2018 exercice:2017 statut:prevision
+p029-t342	0:6	28.3		edition:2018 exercice:2018 statut:prevision
+p029-t342	0:7	28.3		edition:2018 exercice:2018 statut:objectif
 p037-t255	*			budget:budget-general etape:plf exercice:2018 grandeur:ae unite:euro
 p037-t255	*:1			titre:t3
 p037-t255	*:2			titre:t6

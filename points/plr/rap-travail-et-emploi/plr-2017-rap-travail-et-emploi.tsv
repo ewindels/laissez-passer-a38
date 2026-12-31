@@ -1,6 +1,5 @@
 lieu	position	valeur	facteur	tags
-*	*			mission:travail-et-emploi
-p012-t316	*			budget:budget-general exercice:2017 unite:euro
+p012-t316	*			budget:budget-general exercice:2017 mission:travail-et-emploi unite:euro
 p012-t316	*:1			grandeur:ae
 p012-t316	*:2			grandeur:cp
 p012-t316	22:*			etape:execution
@@ -8,7 +7,7 @@ p012-t316	21:1	15994103055
 p012-t316	21:2	15945560685		
 p012-t316	22:1	15628117269		
 p012-t316	22:2	15579630000		
-p013-t231	*			budget:budget-general unite:euro
+p013-t231	*			budget:budget-general mission:travail-et-emploi unite:euro
 p013-t231	*:2			exercice:2016 grandeur:ae maquette:2017
 p013-t231	*:3			exercice:2017 grandeur:ae
 p013-t231	*:4			exercice:2016 grandeur:cp maquette:2017
@@ -253,7 +252,7 @@ p013-t231	48:2	118259054
 p013-t231	48:3	99326669		
 p013-t231	48:4	118259054		
 p013-t231	48:5	99326669		
-p030-t171	*			edition:2017 point-de-vue:citoyen programme:p102 unite:pourcentage
+p030-t171	*			edition:2017 mission:travail-et-emploi point-de-vue:citoyen programme:p102 unite:pourcentage
 p030-t171	*:2			exercice:2015 publication:plr statut:realisation
 p030-t171	*:3			exercice:2016 publication:plr statut:realisation
 p030-t171	*:4			exercice:2017 publication:plf statut:prevision
@@ -288,7 +287,14 @@ p030-t171	5:2	2.8
 p030-t171	5:3	2.9		
 p030-t171	5:4	3		
 p030-t171	5:7	3.8		
-p038-t255	*			budget:budget-general exercice:2017 grandeur:ae unite:euro
+p031-t232	*			indicateur:taux-d-acces-a-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi mission:travail-et-emploi point-de-vue:usager programme:p102 unite:pourcentage
+p031-t232	0:2	28.1		edition:2017 exercice:2015 publication:plr statut:realisation
+p031-t232	0:3	30.5		edition:2017 exercice:2016 publication:plr statut:realisation
+p031-t232	0:4	29		edition:2017 exercice:2017 publication:plf statut:prevision
+p031-t232	0:5	28.1		edition:2018 exercice:2017 publication:plf statut:prevision
+p031-t232	0:6	29.6		edition:2017 exercice:2017 publication:plr statut:realisation
+p031-t232	0:7	31.1		edition:2017 exercice:2017 publication:plf statut:objectif
+p038-t255	*			budget:budget-general exercice:2017 grandeur:ae mission:travail-et-emploi unite:euro
 p038-t255	*:2			titre:t3
 p038-t255	*:3			titre:t6
 p038-t255	*:4			titre:t7
@@ -364,7 +370,7 @@ p038-t255	16:2	1615558168
 p038-t255	16:3	5820254788		
 p038-t255	16:4	5858134		
 p038-t255	16:5	7441671090		
-p038-t541	*			budget:budget-general exercice:2017 grandeur:cp unite:euro
+p038-t541	*			budget:budget-general exercice:2017 grandeur:cp mission:travail-et-emploi unite:euro
 p038-t541	*:2			titre:t3
 p038-t541	*:3			titre:t6
 p038-t541	*:4			titre:t7
@@ -440,7 +446,7 @@ p038-t541	16:2	1615191005
 p038-t541	16:3	6067251635		
 p038-t541	16:4	5858134		
 p038-t541	16:5	7688300774		
-p039-t255	*			budget:budget-general exercice:2016 grandeur:ae maquette:2017 unite:euro
+p039-t255	*			budget:budget-general exercice:2016 grandeur:ae maquette:2017 mission:travail-et-emploi unite:euro
 p039-t255	*:2			titre:t3
 p039-t255	*:3			titre:t6
 p039-t255	*:4			etape:lfi
@@ -507,7 +513,7 @@ p039-t255	12:5	7278610570		etape:lfi fonds-de-concours:inclus
 p039-t255	13:2	1577407439		
 p039-t255	13:3	7315501281		
 p039-t255	13:5	8892908720		
-p039-t519	*			budget:budget-general exercice:2016 grandeur:cp maquette:2017 unite:euro
+p039-t519	*			budget:budget-general exercice:2016 grandeur:cp maquette:2017 mission:travail-et-emploi unite:euro
 p039-t519	*:2			titre:t3
 p039-t519	*:3			titre:t6
 p039-t519	*:4			etape:lfi
@@ -574,7 +580,7 @@ p039-t519	12:5	7535652976		etape:lfi fonds-de-concours:inclus
 p039-t519	13:2	1598915333		
 p039-t519	13:3	6733369913		
 p039-t519	13:5	8332285246		
-p043-t224	*			budget:budget-general exercice:2017 unite:euro
+p043-t224	*			budget:budget-general exercice:2017 mission:travail-et-emploi unite:euro
 p043-t224	*:3			grandeur:ae titre:hors-t2
 p043-t224	*:4			grandeur:ae
 p043-t224	*:6			grandeur:cp titre:hors-t2
@@ -649,12 +655,16 @@ p043-t224	15:3	7441671090
 p043-t224	15:4	7441671090		
 p043-t224	15:6	7688300774		
 p043-t224	15:7	7688300774		
-p095-t530	*			edition:2017 indicateur:part-des-apprentis-preparant-un-diplome-de-niveau-3-et-4 point-de-vue:citoyen programme:p103 unite:pourcentage
+p089	*			dispositif:compte-personnel-de-formation edition:2017 grandeur:dossiers mois:octobre periode:2015-2017 publication:plr statut:realisation unite:nombre
+p089	; [1 281 559] dossiers de formation avaient été validés	1281559		
+p089	dont [784 204] de demandeurs d’emploi	784204		situation:inscrits-a-france-travail
+p089	et [497 355] de salariés	497355		situation:non-inscrits-a-france-travail
+p095-t530	*			edition:2017 indicateur:part-des-apprentis-preparant-un-diplome-de-niveau-3-et-4 mission:travail-et-emploi point-de-vue:citoyen programme:p103 unite:pourcentage
 p095-t530	1:2	64.5		exercice:2015 publication:plr statut:realisation
 p095-t530	1:3	63		exercice:2016 publication:plr statut:realisation
 p095-t530	1:4	70		exercice:2017 publication:plf statut:prevision
 p095-t530	1:7	70		exercice:2017 publication:plf statut:objectif
-p098-t255	*			budget:budget-general exercice:2017 grandeur:ae unite:euro
+p098-t255	*			budget:budget-general exercice:2017 grandeur:ae mission:travail-et-emploi unite:euro
 p098-t255	*:2			titre:t3
 p098-t255	*:3			titre:t6
 p098-t255	*:5			etape:lfi fonds-de-concours:inclus
@@ -743,7 +753,7 @@ p098-t255	18:5	8969869084
 p098-t255	22:2	8607865		
 p098-t255	22:3	7450168244		
 p098-t255	22:4	7458776109		
-p099-t256	*			budget:budget-general exercice:2017 grandeur:cp unite:euro
+p099-t256	*			budget:budget-general exercice:2017 grandeur:cp mission:travail-et-emploi unite:euro
 p099-t256	*:2			titre:t3
 p099-t256	*:3			titre:t6
 p099-t256	*:5			etape:lfi fonds-de-concours:inclus
@@ -832,7 +842,7 @@ p099-t256	18:5	7386605515
 p099-t256	22:2	13722851		
 p099-t256	22:3	7106483288		
 p099-t256	22:4	7120206139		
-p100-t255	*			budget:budget-general exercice:2016 grandeur:ae maquette:2017 unite:euro
+p100-t255	*			budget:budget-general exercice:2016 grandeur:ae maquette:2017 mission:travail-et-emploi unite:euro
 p100-t255	*:2			titre:t3
 p100-t255	*:3			titre:t6
 p100-t255	*:4			etape:execution titre:t7
@@ -925,7 +935,7 @@ p100-t255	21:2	11248216		etape:execution
 p100-t255	21:3	7098080717		etape:execution
 p100-t255	21:4	-20000000		
 p100-t255	21:6	7089328933		etape:execution
-p101-t256	*			budget:budget-general exercice:2016 grandeur:cp maquette:2017 unite:euro
+p101-t256	*			budget:budget-general exercice:2016 grandeur:cp maquette:2017 mission:travail-et-emploi unite:euro
 p101-t256	*:2			titre:t3
 p101-t256	*:3			titre:t6
 p101-t256	*:4			etape:execution titre:t7
@@ -1018,7 +1028,7 @@ p101-t256	21:2	14998276		etape:execution
 p101-t256	21:3	3897064459		etape:execution
 p101-t256	21:4	-20000000		
 p101-t256	21:6	3892062735		etape:execution
-p108-t224	*			budget:budget-general exercice:2017 unite:euro
+p108-t224	*			budget:budget-general exercice:2017 mission:travail-et-emploi unite:euro
 p108-t224	*:3			grandeur:ae titre:hors-t2
 p108-t224	*:4			grandeur:ae
 p108-t224	*:6			grandeur:cp titre:hors-t2
@@ -1123,7 +1133,7 @@ p108-t224	21:3	7458776109
 p108-t224	21:4	7458776109		
 p108-t224	21:6	7120206139		
 p108-t224	21:7	7120206139		
-p158-t255	*			budget:budget-general exercice:2017 grandeur:ae unite:euro
+p158-t255	*			budget:budget-general exercice:2017 grandeur:ae mission:travail-et-emploi unite:euro
 p158-t255	*:2			titre:t3
 p158-t255	*:3			etape:execution titre:t5
 p158-t255	*:4			titre:t6
@@ -1166,7 +1176,7 @@ p158-t255	11:2	24111833		etape:execution
 p158-t255	11:3	23965		
 p158-t255	11:4	19925174		etape:execution
 p158-t255	11:5	44060972		etape:execution
-p158-t505	*			budget:budget-general exercice:2017 grandeur:cp unite:euro
+p158-t505	*			budget:budget-general exercice:2017 grandeur:cp mission:travail-et-emploi unite:euro
 p158-t505	*:2			titre:t3
 p158-t505	*:3			etape:execution titre:t5
 p158-t505	*:4			titre:t6
@@ -1209,7 +1219,7 @@ p158-t505	11:2	31258606		etape:execution
 p158-t505	11:3	54491		
 p158-t505	11:4	53059712		etape:execution
 p158-t505	11:5	84372809		etape:execution
-p159-t255	*			budget:budget-general exercice:2016 grandeur:ae maquette:2017 unite:euro
+p159-t255	*			budget:budget-general exercice:2016 grandeur:ae maquette:2017 mission:travail-et-emploi unite:euro
 p159-t255	*:2			titre:t3
 p159-t255	*:3			etape:execution titre:t5
 p159-t255	*:4			titre:t6
@@ -1252,7 +1262,7 @@ p159-t255	7:2	42126216		etape:execution
 p159-t255	7:3	-78964		
 p159-t255	7:4	16973554		etape:execution
 p159-t255	7:6	59020806		etape:execution
-p159-t444	*			budget:budget-general exercice:2016 grandeur:cp maquette:2017 unite:euro
+p159-t444	*			budget:budget-general exercice:2016 grandeur:cp maquette:2017 mission:travail-et-emploi unite:euro
 p159-t444	*:2			titre:t3
 p159-t444	*:3			etape:execution titre:t5
 p159-t444	*:4			titre:t6
@@ -1295,7 +1305,7 @@ p159-t444	7:2	35411813		etape:execution
 p159-t444	7:3	144990		
 p159-t444	7:4	49016790		etape:execution
 p159-t444	7:6	84573593		etape:execution
-p164-t224	*			budget:budget-general exercice:2017 unite:euro
+p164-t224	*			budget:budget-general exercice:2017 mission:travail-et-emploi unite:euro
 p164-t224	*:3			grandeur:ae titre:hors-t2
 p164-t224	*:4			grandeur:ae
 p164-t224	*:6			grandeur:cp titre:hors-t2
@@ -1340,7 +1350,7 @@ p164-t224	10:3	44060972
 p164-t224	10:4	44060972		
 p164-t224	10:6	84372809		
 p164-t224	10:7	84372809		
-p194-t255	*			budget:budget-general exercice:2017 grandeur:ae unite:euro
+p194-t255	*			budget:budget-general exercice:2017 grandeur:ae mission:travail-et-emploi unite:euro
 p194-t255	*:2			titre:t2
 p194-t255	*:3			titre:t3
 p194-t255	*:4			etape:execution titre:t5
@@ -1450,7 +1460,7 @@ p194-t255	28:3	63091361		etape:execution
 p194-t255	28:4	241665		
 p194-t255	28:5	941988		etape:execution
 p194-t255	28:6	683609098		etape:execution
-p195-t256	*			budget:budget-general exercice:2017 grandeur:cp unite:euro
+p195-t256	*			budget:budget-general exercice:2017 grandeur:cp mission:travail-et-emploi unite:euro
 p195-t256	*:2			titre:t2
 p195-t256	*:3			titre:t3
 p195-t256	*:4			etape:execution titre:t5
@@ -1560,7 +1570,7 @@ p195-t256	28:3	66202522		etape:execution
 p195-t256	28:4	172396		
 p195-t256	28:5	1041276		etape:execution
 p195-t256	28:6	686750278		etape:execution
-p196-t255	*			budget:budget-general exercice:2016 grandeur:ae maquette:2017 unite:euro
+p196-t255	*			budget:budget-general exercice:2016 grandeur:ae maquette:2017 mission:travail-et-emploi unite:euro
 p196-t255	*:2			titre:t2
 p196-t255	*:3			titre:t3
 p196-t255	*:4			etape:execution titre:t5
@@ -1671,7 +1681,7 @@ p196-t255	25:3	99837691		etape:execution
 p196-t255	25:4	3008996		
 p196-t255	25:5	397733		etape:execution
 p196-t255	25:7	723009788		etape:execution
-p197-t256	*			budget:budget-general exercice:2016 grandeur:cp maquette:2017 unite:euro
+p197-t256	*			budget:budget-general exercice:2016 grandeur:cp maquette:2017 mission:travail-et-emploi unite:euro
 p197-t256	*:2			titre:t2
 p197-t256	*:3			titre:t3
 p197-t256	*:4			etape:execution titre:t5
@@ -1782,7 +1792,7 @@ p197-t256	25:3	93665271		etape:execution
 p197-t256	25:4	3064460		
 p197-t256	25:5	416722		etape:execution
 p197-t256	25:7	716911821		etape:execution
-p201-t224	*			budget:budget-general exercice:2017 unite:euro
+p201-t224	*			budget:budget-general exercice:2017 mission:travail-et-emploi unite:euro
 p201-t224	*:2			grandeur:ae titre:t2
 p201-t224	*:3			grandeur:ae titre:hors-t2
 p201-t224	*:4			grandeur:ae

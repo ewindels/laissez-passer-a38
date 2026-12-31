@@ -1,0 +1,139 @@
+lieu	position	valeur	facteur	tags
+*	*			grandeur:taux-d-acces-a-l-emploi-dans-les-6-mois-suivant-une-formation situation:inscrits-a-france-travail statut:realisation unite:pourcentage
+p001-t005	*			exercice:2015 methode:declarations-prealables-a-l-embauche
+p001-t005	0:1	55.2		dispositif:aide-individuelle-a-la-formation
+p001-t005	1:1	47.1		dispositif:action-de-formation-conventionnee
+p001-t005	2:1	84.5		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p001-t005	3:1	81		dispositif:action-de-formation-prealable-au-recrutement
+p001-t005	4:1	62.9		dispositif:preparation-operationnelle-a-l-emploi-collective
+p001-t005	5:1	52.8		financeur:conseils-regionaux
+p001-t005	6:1	48.1		financeur:autre-financeur
+p001-t005	7:1	30.9		financeur:non-renseigne
+p001-t005	8:1	52.1		
+p002-t005	*			exercice:2016 methode:declarations-prealables-a-l-embauche
+p002-t005	0:1	54.2		dispositif:aide-individuelle-a-la-formation
+p002-t005	1:1	44.1		dispositif:action-de-formation-conventionnee
+p002-t005	2:1	86.2		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p002-t005	3:1	80.5		dispositif:action-de-formation-prealable-au-recrutement
+p002-t005	4:1	64.8		dispositif:preparation-operationnelle-a-l-emploi-collective
+p002-t005	5:1	44.4		financeur:conseils-regionaux
+p002-t005	6:1	48.1		financeur:autre-financeur
+p002-t005	7:1	34.3		financeur:non-renseigne
+p002-t005	8:1	50.9		
+p003-t005	*			exercice:2017 methode:declarations-prealables-a-l-embauche
+p003-t005	0:1	52.7		dispositif:aide-individuelle-a-la-formation
+p003-t005	1:1	46.9		dispositif:action-de-formation-conventionnee
+p003-t005	2:1	85.9		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p003-t005	3:1	82.2		dispositif:action-de-formation-prealable-au-recrutement
+p003-t005	4:1	65		dispositif:preparation-operationnelle-a-l-emploi-collective
+p003-t005	5:1	44.1		financeur:conseils-regionaux
+p003-t005	6:1	45.3		financeur:autre-financeur
+p003-t005	7:1	39.4		financeur:non-renseigne
+p003-t005	8:1	51.2		
+p004-t005	*			exercice:2018 methode:declarations-prealables-a-l-embauche
+p004-t005	0:1	55.4		dispositif:aide-individuelle-a-la-formation
+p004-t005	1:1	48.4		dispositif:action-de-formation-conventionnee
+p004-t005	2:1	86		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p004-t005	3:1	81.9		dispositif:action-de-formation-prealable-au-recrutement
+p004-t005	4:1	66.5		dispositif:preparation-operationnelle-a-l-emploi-collective
+p004-t005	5:1	46.3		financeur:conseils-regionaux
+p004-t005	6:1	47		financeur:autre-financeur
+p004-t005	7:1	41.7		financeur:non-renseigne
+p004-t005	8:1	54		
+p005-t005	*			exercice:2019 methode:declarations-prealables-a-l-embauche
+p005-t005	0:1	54.7		dispositif:aide-individuelle-a-la-formation
+p005-t005	1:1	44.3		dispositif:action-de-formation-conventionnee
+p005-t005	2:1	83.2		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p005-t005	3:1	81.4		dispositif:action-de-formation-prealable-au-recrutement
+p005-t005	4:1	64.8		dispositif:preparation-operationnelle-a-l-emploi-collective
+p005-t005	5:1	43.7		financeur:conseils-regionaux
+p005-t005	6:1	44.4		financeur:autre-financeur
+p005-t005	7:1	40.1		financeur:non-renseigne
+p005-t005	8:1	52		
+p006-t005	*			exercice:2020 methode:declarations-prealables-a-l-embauche
+p006-t005	0:1	47.1		dispositif:aide-individuelle-a-la-formation
+p006-t005	1:1	37.4		dispositif:action-de-formation-conventionnee
+p006-t005	2:1	78.7		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p006-t005	3:1	80		dispositif:action-de-formation-prealable-au-recrutement
+p006-t005	4:1	59		dispositif:preparation-operationnelle-a-l-emploi-collective
+p006-t005	5:1	41.9		financeur:conseils-regionaux
+p006-t005	6:1	57.3		dispositif:cpf-autonome
+p006-t005	7:1	41.7		financeur:autre-financeur
+p006-t005	8:1	30.4		financeur:non-renseigne
+p006-t005	9:1	49.5		
+p007-t005	*			exercice:2021 methode:declarations-prealables-a-l-embauche
+p007-t005	0:1	53.2		dispositif:aide-individuelle-a-la-formation
+p007-t005	1:1	45.2		dispositif:action-de-formation-conventionnee
+p007-t005	2:1	85.2		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p007-t005	3:1	83.6		dispositif:action-de-formation-prealable-au-recrutement
+p007-t005	4:1	67.4		dispositif:preparation-operationnelle-a-l-emploi-collective
+p007-t005	5:1	48.8		financeur:conseils-regionaux
+p007-t005	6:1	59.3		dispositif:cpf-autonome
+p007-t005	7:1	46.7		financeur:autre-financeur
+p007-t005	8:1	36.4		financeur:non-renseigne
+p007-t005	9:1	55.7		
+p008-t005	*			exercice:2022 methode:declarations-prealables-a-l-embauche
+p008-t005	0:1	52.5		dispositif:aide-individuelle-a-la-formation
+p008-t005	1:1	41.4		dispositif:action-de-formation-conventionnee
+p008-t005	2:1	84.2		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p008-t005	3:1	81.2		dispositif:action-de-formation-prealable-au-recrutement
+p008-t005	4:1	65.5		dispositif:preparation-operationnelle-a-l-emploi-collective
+p008-t005	5:1	45.6		financeur:conseils-regionaux
+p008-t005	6:1	57.6		dispositif:cpf-autonome
+p008-t005	7:1	42.1		financeur:autre-financeur
+p008-t005	8:1	32.6		financeur:non-renseigne
+p008-t005	9:1	53.6		
+p009-t005	*			exercice:2023 methode:declarations-prealables-a-l-embauche
+p009-t005	0:1	53.7		dispositif:aide-individuelle-a-la-formation
+p009-t005	1:1	40.9		dispositif:action-de-formation-conventionnee
+p009-t005	2:1	83.7		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p009-t005	3:1	83.4		dispositif:action-de-formation-prealable-au-recrutement
+p009-t005	4:1	65.4		dispositif:preparation-operationnelle-a-l-emploi-collective
+p009-t005	5:1	44.6		financeur:conseils-regionaux
+p009-t005	6:1	59.9		dispositif:cpf-autonome
+p009-t005	7:1	42		financeur:autre-financeur
+p009-t005	8:1	29.2		financeur:non-renseigne
+p009-t005	9:1	53.8		
+p010-t005	*			exercice:2022 methode:declarations-sociales-nominatives
+p010-t005	0:1	58.2		dispositif:aide-individuelle-a-la-formation
+p010-t005	1:1	45.8		dispositif:action-de-formation-conventionnee
+p010-t005	2:1	86.3		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p010-t005	3:1	85		dispositif:action-de-formation-prealable-au-recrutement
+p010-t005	4:1	73.7		dispositif:preparation-operationnelle-a-l-emploi-collective
+p010-t005	5:1	50.9		financeur:conseils-regionaux
+p010-t005	6:1	66.6		dispositif:cpf-autonome
+p010-t005	7:1	48.7		financeur:autre-financeur
+p010-t005	8:1	41.3		financeur:non-renseigne
+p010-t005	9:1	60.3		
+p011-t005	*			exercice:2023 methode:declarations-sociales-nominatives
+p011-t005	0:1	58.2		dispositif:aide-individuelle-a-la-formation
+p011-t005	1:1	44.4		dispositif:action-de-formation-conventionnee
+p011-t005	2:1	84.7		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p011-t005	3:1	85.8		dispositif:action-de-formation-prealable-au-recrutement
+p011-t005	4:1	71.3		dispositif:preparation-operationnelle-a-l-emploi-collective
+p011-t005	5:1	48.7		financeur:conseils-regionaux
+p011-t005	6:1	66.3		dispositif:cpf-autonome
+p011-t005	7:1	47.7		financeur:autre-financeur
+p011-t005	8:1	37.8		financeur:non-renseigne
+p011-t005	9:1	58.7		
+p012-t005	*			exercice:2024 methode:declarations-sociales-nominatives
+p012-t005	0:1	58		dispositif:aide-individuelle-a-la-formation
+p012-t005	1:1	44.2		dispositif:action-de-formation-conventionnee
+p012-t005	2:1	83.1		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p012-t005	3:1	86.6		dispositif:action-de-formation-prealable-au-recrutement
+p012-t005	4:1	68.1		dispositif:preparation-operationnelle-a-l-emploi-collective
+p012-t005	5:1	49.5		financeur:conseils-regionaux
+p012-t005	6:1	66.5		dispositif:cpf-autonome
+p012-t005	7:1	49.3		financeur:autre-financeur
+p012-t005	8:1	32		financeur:non-renseigne
+p012-t005	9:1	60.1		
+p013-t005	*			exercice:2025 methode:declarations-sociales-nominatives
+p013-t005	0:1	58.3		dispositif:aide-individuelle-a-la-formation
+p013-t005	1:1	45.1		dispositif:action-de-formation-conventionnee
+p013-t005	2:1	83.7		dispositif:preparation-operationnelle-a-l-emploi-individuelle
+p013-t005	3:1	60.9		dispositif:preparation-operationnelle-a-l-emploi-collective
+p013-t005	4:1	48.7		financeur:conseils-regionaux
+p013-t005	5:1	65.1		dispositif:cpf-autonome
+p013-t005	6:1	52.6		financeur:autre-financeur
+p013-t005	7:1	29.5		financeur:non-renseigne
+p013-t005	8:1	61		
