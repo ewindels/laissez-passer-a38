@@ -1,0 +1,24 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2015 publication:plf statut:realisation
+p081	*			dispositif:assurance-vie exercice:2013 unite:euro
+p081	année 2013 à environ [10,7 milliards d’euros]	10700000000	1000000000	grandeur:collecte-nette
+p081	se sont élevés à [1 456 milliards d’euros]	1456000000000	1000000000	grandeur:encours
+p091-t488	*			dispositif:assurance-vie grandeur:taux-de-detention methode:estimation-par-enquete unite:pourcentage
+p091-t488	3:2	41.8		exercice:2011
+p091-t488	3:3	41.8		exercice:2012
+p091-t488	3:4	41.8		exercice:2013
+p092-t453	*			methode:comptes-financiers-des-menages
+p092-t453	*:2			exercice:2011 grandeur:encours unite:euro
+p092-t453	*:4			exercice:2012 grandeur:encours unite:euro
+p092-t453	*:6			exercice:2013 grandeur:encours unite:euro
+p092-t453	5:*			dispositif:assurance-vie
+p092-t453	6:*			dispositif:placements-financiers-des-menages
+p092-t453	5:2	1432000000000	1000000000	
+p092-t453	5:3	41.4		exercice:2011 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p092-t453	5:4	1476000000000	1000000000	
+p092-t453	5:5	40.4		exercice:2012 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p092-t453	5:6	1538000000000	1000000000	
+p092-t453	5:7	40.1		exercice:2013 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p092-t453	6:2	3459000000000	1000000000	
+p092-t453	6:4	3652000000000	1000000000	
+p092-t453	6:6	3833000000000	1000000000	

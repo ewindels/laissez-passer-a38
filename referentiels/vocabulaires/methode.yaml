@@ -24,3 +24,8 @@ valeurs:
   extrapolation-a-partir-des-cas-connus:
     nom: "Extrapolation à partir des cas connus"
     # la part mesurée là où l'information est renseignée, appliquée à tous les cas
+  comptes-financiers-des-menages:
+    nom: "Comptes financiers des ménages (Banque de France)"
+    # valeur de marché ; l'assurance-vie y couvre tous les droits des ménages sur les provisions des assureurs et des fonds
+    # de pension, épargne retraite comprise. Sans ce tag, un encours d'assurance-vie est celui que déclarent les assureurs
+    # (provisions mathématiques et participation aux bénéfices), plus bas

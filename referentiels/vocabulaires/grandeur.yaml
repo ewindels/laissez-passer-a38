@@ -615,6 +615,22 @@ valeurs:
     nom: "Encours"
     # ce que vaut l'épargne placée, à une date : sans `mois`, en fin d'année (la source date parfois ce niveau du
     # 1er janvier suivant : `exercice:2020` pour le 01/01/2021) ; avec `mois`, à la fin de ce mois
+  collecte-nette:
+    nom: "Collecte nette"
+    # les versements moins les retraits (cotisations moins prestations), dans l'année ; négative en cas de décollecte
+  part-dans-l-epargne-financiere:
+    nom: "Part dans l'épargne financière des ménages"
+    # l'encours rapporté au total des placements financiers des ménages, à la même date
+  taux-de-detention:
+    nom: "Part des ménages détenteurs"
+    # les ménages dont au moins une personne détient le produit ; `exercice` est l'année de l'enquête que donne la source ;
+    # avec `age`, l'âge de la personne de référence du ménage
+  contrats:
+    nom: "Contrats en cours"
+    # une même personne peut en avoir plusieurs : ce n'est pas un nombre de `titulaires`
+  beneficiaires-designes:
+    nom: "Bénéficiaires désignés"
+    # les personnes qui recevront le capital au décès de l'assuré ; ni `titulaires`, ni `beneficiaires`
   titulaires:
     nom: "Titulaires"
     # les détenteurs d'un plan ou d'un contrat, à une date (même règle de date que `encours`), d'après les

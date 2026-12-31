@@ -1,8 +1,28 @@
 lieu	position	valeur	facteur	tags
-p079-t316	*			indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 publication:plf unite:pourcentage
+*	*			publication:plf
+p079-t316	*			indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 unite:pourcentage
 p079-t316	0:2	38.6		edition:2014 exercice:2011 statut:realisation
 p079-t316	0:3	38.5		edition:2014 exercice:2012 statut:realisation
 p079-t316	0:4	39		edition:2013 exercice:2013 statut:prevision
 p079-t316	0:5	39		edition:2014 exercice:2013 statut:prevision
 p079-t316	0:6	40		edition:2014 exercice:2014 statut:prevision
 p079-t316	0:7	40		edition:2014 exercice:2015 statut:objectif
+p089-t372	*			dispositif:assurance-vie edition:2014 grandeur:taux-de-detention methode:estimation-par-enquete statut:realisation unite:pourcentage
+p089-t372	4:2	41.8		exercice:2010
+p089-t372	4:3	41.8		exercice:2011
+p089-t372	4:4	41.8		exercice:2012
+p090-t448	*			edition:2014 methode:comptes-financiers-des-menages statut:realisation
+p090-t448	*:2			exercice:2010 grandeur:encours unite:euro
+p090-t448	*:4			exercice:2011 grandeur:encours unite:euro
+p090-t448	*:6			exercice:2012 grandeur:encours unite:euro
+p090-t448	5:*			dispositif:assurance-vie
+p090-t448	6:*			dispositif:placements-financiers-des-menages
+p090-t448	5:2	1409000000000	1000000000	
+p090-t448	5:3	40.6		exercice:2010 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p090-t448	5:4	1429000000000	1000000000	
+p090-t448	5:5	41.1		exercice:2011 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p090-t448	5:6	1469000000000	1000000000	
+p090-t448	5:7	40.1		exercice:2012 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p090-t448	6:2	3476000000000	1000000000	
+p090-t448	6:4	3478000000000	1000000000	
+p090-t448	6:6	3662000000000	1000000000	

@@ -1,5 +1,25 @@
 lieu	position	valeur	facteur	tags
-p113-t327	*			edition:2010 indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 publication:plf unite:pourcentage
+*	*			edition:2010 publication:plf
+p106-t363	*			dispositif:assurance-vie grandeur:titulaires statut:realisation unite:menage
+p106-t363	4:2	12200000	1000000	exercice:2006
+p106-t363	4:3	12500000	1000000	exercice:2007
+p106-t363	4:4	12500000	1000000	exercice:2008
+p107-t131	*			methode:comptes-financiers-des-menages statut:realisation
+p107-t131	*:2			exercice:2006 grandeur:encours unite:euro
+p107-t131	*:4			exercice:2007 grandeur:encours unite:euro
+p107-t131	*:6			exercice:2008 grandeur:encours unite:euro
+p107-t131	5:*			dispositif:assurance-vie
+p107-t131	6:*			dispositif:placements-financiers-des-menages
+p107-t131	5:2	1125000000000	1000000000	
+p107-t131	5:3	36.1		exercice:2006 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p107-t131	5:4	1228600000000	1000000000	
+p107-t131	5:5	38.6		exercice:2007 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p107-t131	5:6	1247000000000	1000000000	
+p107-t131	5:7	40.4		exercice:2008 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p107-t131	6:2	3117000000000	1000000000	
+p107-t131	6:4	3181600000000	1000000000	
+p107-t131	6:6	3086000000000	1000000000	
+p113-t327	*			indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 unite:pourcentage
 p113-t327	0:2	40		exercice:2007 statut:realisation
 p113-t327	0:3	40		exercice:2008 statut:realisation
 p113-t327	0:5	40		exercice:2009 statut:prevision

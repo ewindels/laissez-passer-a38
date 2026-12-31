@@ -1,5 +1,5 @@
 lieu	position	valeur	facteur	tags
-*	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
+p010-t260	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
 p010-t260	*:1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p010-t260	*:2			etape:plf exercice:2020 grandeur:ae
 p010-t260	*:4			etape:lfi exercice:2019 grandeur:cp maquette:2020
@@ -98,27 +98,28 @@ p010-t260	18:1	42288181941
 p010-t260	18:2	38330279081		
 p010-t260	18:4	42471457783		
 p010-t260	18:5	38505177315		
+p012-t249	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
 p012-t249	12:1	42288181941		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p012-t249	12:2	38330279081		etape:plf exercice:2020 grandeur:ae
 p012-t249	12:4	42471457783		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p012-t249	12:5	38505177315		etape:plf exercice:2020 grandeur:cp
-p024-t273	*			etape:plf exercice:2020 grandeur:ae titre:t4
+p024-t273	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:engagements-financiers-de-l-etat titre:t4 unite:euro
 p024-t273	0:1	37017000000		action:p117-01
 p024-t273	1:1	1132000000		action:p117-03
 p024-t273	2:1	38149000000		programme:p117
-p024-t399	*			etape:plf exercice:2020 grandeur:cp titre:t4
+p024-t399	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:engagements-financiers-de-l-etat titre:t4 unite:euro
 p024-t399	0:1	37017000000		action:p117-01
 p024-t399	1:1	1132000000		action:p117-03
 p024-t399	2:1	38149000000		programme:p117
-p025-t263	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 titre:t4
+p025-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:engagements-financiers-de-l-etat titre:t4 unite:euro
 p025-t263	0:1	41105000000		action:p117-01
 p025-t263	1:1	956000000		action:p117-03
 p025-t263	2:1	42061000000		programme:p117
-p025-t390	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 titre:t4
+p025-t390	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:engagements-financiers-de-l-etat titre:t4 unite:euro
 p025-t390	0:1	41105000000		action:p117-01
 p025-t390	1:1	956000000		action:p117-03
 p025-t390	2:1	42061000000		programme:p117
-p027-t232	*			etape:plf exercice:2020
+p027-t232	*			budget:budget-general etape:plf exercice:2020 mission:engagements-financiers-de-l-etat unite:euro
 p027-t232	*:1			grandeur:ae titre:t2
 p027-t232	*:2			grandeur:ae titre:hors-t2
 p027-t232	*:3			grandeur:ae
@@ -146,7 +147,7 @@ p027-t232	2:3	38149000000
 p027-t232	2:4	0		
 p027-t232	2:5	38149000000		
 p027-t232	2:6	38149000000		
-p049-t273	*			etape:plf exercice:2020 grandeur:ae titre:t6
+p049-t273	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:engagements-financiers-de-l-etat titre:t6 unite:euro
 p049-t273	0:1	900000		action:p114-01
 p049-t273	1:1	43000000		action:p114-02
 p049-t273	2:1	1200000		action:p114-03
@@ -159,7 +160,7 @@ p049-t273	8:1	0		sous-action:p114-04-05
 p049-t273	9:1	6000000		sous-action:p114-04-06
 p049-t273	10:1	500000		action:p114-05
 p049-t273	11:1	94100000		programme:p114
-p049-t555	*			etape:plf exercice:2020 grandeur:cp titre:t6
+p049-t555	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:engagements-financiers-de-l-etat titre:t6 unite:euro
 p049-t555	0:1	900000		action:p114-01
 p049-t555	1:1	43000000		action:p114-02
 p049-t555	2:1	1200000		action:p114-03
@@ -172,7 +173,7 @@ p049-t555	8:1	0		sous-action:p114-04-05
 p049-t555	9:1	6000000		sous-action:p114-04-06
 p049-t555	10:1	500000		action:p114-05
 p049-t555	11:1	94100000		programme:p114
-p050-t263	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 titre:t6
+p050-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:engagements-financiers-de-l-etat titre:t6 unite:euro
 p050-t263	0:1	900000		action:p114-01
 p050-t263	1:1	53000000		action:p114-02
 p050-t263	2:1	1400000		action:p114-03
@@ -182,7 +183,7 @@ p050-t263	5:1	1000000		sous-action:p114-04-03
 p050-t263	6:1	25000000		sous-action:p114-04-06
 p050-t263	7:1	500000		action:p114-05
 p050-t263	8:1	125300000		programme:p114
-p050-t505	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 titre:t6
+p050-t505	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:engagements-financiers-de-l-etat titre:t6 unite:euro
 p050-t505	0:1	900000		action:p114-01
 p050-t505	1:1	53000000		action:p114-02
 p050-t505	2:1	1400000		action:p114-03
@@ -192,7 +193,7 @@ p050-t505	5:1	1000000		sous-action:p114-04-03
 p050-t505	6:1	25000000		sous-action:p114-04-06
 p050-t505	7:1	500000		action:p114-05
 p050-t505	8:1	125300000		programme:p114
-p052-t243	*			etape:plf exercice:2020
+p052-t243	*			budget:budget-general etape:plf exercice:2020 mission:engagements-financiers-de-l-etat unite:euro
 p052-t243	*:1			grandeur:ae titre:t2
 p052-t243	*:2			grandeur:ae titre:hors-t2
 p052-t243	*:3			grandeur:ae
@@ -283,7 +284,11 @@ p052-t243	11:3	94100000
 p052-t243	11:4	0		
 p052-t243	11:5	94100000		
 p052-t243	11:6	94100000		
-p070-t273	*			etape:plf exercice:2020 grandeur:ae
+p069	*			dispositif:assurance-vie edition:2020 publication:plf statut:realisation unite:euro
+p069	elle avait atteint [8,3 Md€]	8300000000.000001	1000000000	exercice:2017 grandeur:collecte-nette
+p069	se sont élevés à [1 700 Md€]	1700000000000	1000000000	exercice:2018 grandeur:encours
+p069	s’établit à [22,4 Md€] sur l’année 2018	22400000000	1000000000	exercice:2018 grandeur:collecte-nette
+p070-t273	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:engagements-financiers-de-l-etat unite:euro
 p070-t273	*:1			titre:t3
 p070-t273	*:2			titre:t6
 p070-t273	0:*			action:p145-01
@@ -298,7 +303,7 @@ p070-t273	1:3	184173
 p070-t273	2:1	1688049		
 p070-t273	2:2	85491032		
 p070-t273	2:3	87179081		
-p070-t408	*			etape:plf exercice:2020 grandeur:cp
+p070-t408	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:engagements-financiers-de-l-etat unite:euro
 p070-t408	*:1			titre:t3
 p070-t408	*:2			titre:t6
 p070-t408	0:*			action:p145-01
@@ -313,7 +318,7 @@ p070-t408	1:3	184173
 p070-t408	2:1	1688049		
 p070-t408	2:2	85491032		
 p070-t408	2:3	87179081		
-p071-t263	*			etape:lfi exercice:2019 grandeur:ae maquette:2020
+p071-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:engagements-financiers-de-l-etat unite:euro
 p071-t263	*:1			titre:t3
 p071-t263	*:2			titre:t6
 p071-t263	0:*			action:p145-01
@@ -328,7 +333,7 @@ p071-t263	1:3	880000
 p071-t263	2:1	1955941		
 p071-t263	2:2	99926000		
 p071-t263	2:3	101881941		
-p071-t398	*			etape:lfi exercice:2019 grandeur:cp maquette:2020
+p071-t398	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:engagements-financiers-de-l-etat unite:euro
 p071-t398	*:1			titre:t3
 p071-t398	*:2			titre:t6
 p071-t398	0:*			action:p145-01
@@ -343,7 +348,7 @@ p071-t398	1:3	880000
 p071-t398	2:1	1955941		
 p071-t398	2:2	99926000		
 p071-t398	2:3	101881941		
-p078-t243	*			etape:plf exercice:2020
+p078-t243	*			budget:budget-general etape:plf exercice:2020 mission:engagements-financiers-de-l-etat unite:euro
 p078-t243	*:1			grandeur:ae titre:t2
 p078-t243	*:2			grandeur:ae titre:hors-t2
 p078-t243	*:3			grandeur:ae
@@ -371,13 +376,33 @@ p078-t243	2:3	87179081
 p078-t243	2:4	0		
 p078-t243	2:5	87179081		
 p078-t243	2:6	87179081		
-p092-t273	*			etape:plf exercice:2020 grandeur:ae titre:t3
+p079-t453	*			dispositif:assurance-vie edition:2020 grandeur:taux-de-detention methode:estimation-par-enquete publication:plf statut:realisation territoire:france-metropolitaine unite:pourcentage
+p079-t453	4:2	36.5		exercice:2015
+p079-t453	4:3	36.5		exercice:2016
+p079-t453	4:4	36.5		exercice:2017
+p079-t453	4:5	39		exercice:2018
+p080-t452	*			edition:2020 methode:comptes-financiers-des-menages publication:plf statut:realisation
+p080-t452	*:2			exercice:2016 grandeur:encours unite:euro
+p080-t452	*:4			exercice:2017 grandeur:encours unite:euro
+p080-t452	*:6			exercice:2018 grandeur:encours unite:euro
+p080-t452	5:*			dispositif:assurance-vie
+p080-t452	6:*			dispositif:placements-financiers-des-menages
+p080-t452	5:2	1566600000000	1000000000	
+p080-t452	5:3	35		exercice:2016 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p080-t452	5:4	1581900000000	1000000000	
+p080-t452	5:5	35		exercice:2017 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p080-t452	5:6	1576700000000	1000000000	
+p080-t452	5:7	35		exercice:2018 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p080-t452	6:2	4482200000000	1000000000	
+p080-t452	6:4	4562800000000	1000000000	
+p080-t452	6:6	4563000000000	1000000000	
+p092-t273	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:engagements-financiers-de-l-etat titre:t3 unite:euro
 p092-t273	0:1	0		action:p336-01
 p092-t273	1:1	0		programme:p336
-p092-t394	*			etape:plf exercice:2020 grandeur:cp titre:t3
+p092-t394	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:engagements-financiers-de-l-etat titre:t3 unite:euro
 p092-t394	0:1	0		action:p336-01
 p092-t394	1:1	0		programme:p336
-p095-t243	*			etape:plf exercice:2020
+p095-t243	*			budget:budget-general etape:plf exercice:2020 mission:engagements-financiers-de-l-etat unite:euro
 p095-t243	*:1			grandeur:ae titre:t2
 p095-t243	*:2			grandeur:ae titre:hors-t2
 p095-t243	*:3			grandeur:ae
@@ -398,13 +423,13 @@ p095-t243	1:3	0
 p095-t243	1:4	0		
 p095-t243	1:5	0		
 p095-t243	1:6	0		
-p100-t273	*			etape:plf exercice:2020 grandeur:ae titre:t3
+p100-t273	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:engagements-financiers-de-l-etat titre:t3 unite:euro
 p100-t273	0:1	0		action:p338-01
 p100-t273	1:1	0		programme:p338
-p100-t394	*			etape:plf exercice:2020 grandeur:cp titre:t3
+p100-t394	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:engagements-financiers-de-l-etat titre:t3 unite:euro
 p100-t394	0:1	0		action:p338-01
 p100-t394	1:1	0		programme:p338
-p103-t243	*			etape:plf exercice:2020
+p103-t243	*			budget:budget-general etape:plf exercice:2020 mission:engagements-financiers-de-l-etat unite:euro
 p103-t243	*:1			grandeur:ae titre:t2
 p103-t243	*:2			grandeur:ae titre:hors-t2
 p103-t243	*:3			grandeur:ae
@@ -425,7 +450,7 @@ p103-t243	1:3	0
 p103-t243	1:4	0		
 p103-t243	1:5	0		
 p103-t243	1:6	0		
-p112-t273	*			etape:plf exercice:2020 grandeur:ae
+p112-t273	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:engagements-financiers-de-l-etat unite:euro
 p112-t273	*:1			titre:t3
 p112-t273	*:2			titre:t6
 p112-t273	0:*			action:p344-01
@@ -436,7 +461,7 @@ p112-t273	0:3	0
 p112-t273	1:1	0		
 p112-t273	1:2	0		
 p112-t273	1:3	0		
-p112-t394	*			etape:plf exercice:2020 grandeur:cp
+p112-t394	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:engagements-financiers-de-l-etat unite:euro
 p112-t394	*:1			titre:t3
 p112-t394	*:2			titre:t6
 p112-t394	0:*			action:p344-01
@@ -447,7 +472,7 @@ p112-t394	0:3	174898234
 p112-t394	1:1	95000		
 p112-t394	1:2	174803234		
 p112-t394	1:3	174898234		
-p113-t263	*			etape:lfi exercice:2019 grandeur:ae maquette:2020
+p113-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:engagements-financiers-de-l-etat unite:euro
 p113-t263	*:1			titre:t3
 p113-t263	*:2			titre:t6
 p113-t263	0:*			action:p344-01
@@ -458,7 +483,7 @@ p113-t263	0:3	0
 p113-t263	1:1	0		
 p113-t263	1:2	0		
 p113-t263	1:3	0		
-p113-t384	*			etape:lfi exercice:2019 grandeur:cp maquette:2020
+p113-t384	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:engagements-financiers-de-l-etat unite:euro
 p113-t384	*:1			titre:t3
 p113-t384	*:2			titre:t6
 p113-t384	0:*			action:p344-01
@@ -469,7 +494,7 @@ p113-t384	0:3	183275842
 p113-t384	1:1	94500		
 p113-t384	1:2	183181342		
 p113-t384	1:3	183275842		
-p115-t243	*			etape:plf exercice:2020
+p115-t243	*			budget:budget-general etape:plf exercice:2020 mission:engagements-financiers-de-l-etat unite:euro
 p115-t243	*:1			grandeur:ae titre:t2
 p115-t243	*:2			grandeur:ae titre:hors-t2
 p115-t243	*:3			grandeur:ae

@@ -14,7 +14,10 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 274
+    imprime: "37 millions d’épargnants en assurance-vie qui détiennent au total 54 millions de contrats"
+    motif: "ce nombre paraît compter les bénéficiaires désignés, pas les épargnants : d'après la même fédération, 18 millions d'assurés et 38 millions de bénéficiaires fin 2022 (rapport du Sénat n° 272, 2022-2023, p. 61) ; le nombre d'épargnants de 2017 n'est pas connu"
 ---
 
 <!-- p. 1 -->

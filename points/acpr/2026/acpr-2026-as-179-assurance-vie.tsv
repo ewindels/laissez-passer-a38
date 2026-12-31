@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p002	*			dispositif:assurance-vie-hors-epargne-retraite edition:2026 grandeur:collecte-nette publication:rapport statut:realisation unite:euro
+p002	année précédente ([+22,8] mds en 2024)	22800000000	1000000000	exercice:2024
+p002	exceptionnelle de [+44 milliards d’euros]	44000000000	1000000000	exercice:2025
