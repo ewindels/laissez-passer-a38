@@ -48,3 +48,5 @@ valeurs:
     nom: "Variation par dépose ou remplacement"
   variation-par-deploiement:
     nom: "Variation par déploiement"
+  mediane:
+    nom: "Médiane"

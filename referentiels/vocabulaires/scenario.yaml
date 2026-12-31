@@ -45,3 +45,6 @@ valeurs:
     nom: "Après versement du chèque énergie"
   sans-bouclier-tarifaire-ni-cheque-energie:
     nom: "Sans bouclier tarifaire ni chèque énergie"
+  encadrement-des-loyers-maintenu:
+    nom: "Si l'encadrement des loyers s'était appliqué"
+    # Paris en 2018, entre l'annulation de l'encadrement (novembre 2017) et son retour (juillet 2019)

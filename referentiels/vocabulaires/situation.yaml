@@ -119,3 +119,9 @@ valeurs:
     nom: Après une fin de contrat à durée limitée
   apres-une-autre-fin-de-contrat:
     nom: Après une autre fin de contrat (ni licenciement, ni durée limitée, ni rupture conventionnelle)
+  loyer-entre-les-loyers-de-reference-minore-et-majore:
+    nom: "Loyer compris entre le loyer de référence minoré et le loyer de référence majoré"
+  locataires-depuis-moins-d-un-an:
+    nom: "Locataires depuis moins d'un an"
+  locataires-depuis-un-an-ou-plus:
+    nom: "Locataires depuis un an ou plus"

@@ -106,3 +106,5 @@ valeurs:
     nom: "Tonne d'équivalent CO2"
   tonne-de-co2:
     nom: Tonne de CO2
+  euro-par-metre-carre:
+    nom: "Euro par mètre carré"

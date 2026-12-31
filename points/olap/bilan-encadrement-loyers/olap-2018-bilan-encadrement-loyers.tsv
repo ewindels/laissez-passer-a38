@@ -1,0 +1,9 @@
+lieu	position	valeur	facteur	tags
+*	*			calcul:part dispositif:encadrement-des-loyers grandeur:emmenagements situation:loyer-superieur-au-loyer-de-reference-majore statut:realisation statut-d-occupation:locataire-du-parc-prive territoire:paris
+p002	: [21 %] en 2017	21		exercice:2017
+p002	en 2016 et [26 %] en 2015	26		exercice:2015
+p002	en 2017, [23 %] en 2016	23		exercice:2016
+p002	ont atteint [28 %] en 2018	28		exercice:2018 scenario:encadrement-des-loyers-maintenu
+p004	en 2015 à [21 %] en 2017	21		exercice:2017
+p004	s’inscrit en hausse à [28 %]	28		exercice:2018 scenario:encadrement-des-loyers-maintenu
+p004	être passée de [26 %] en 2015	26		exercice:2015

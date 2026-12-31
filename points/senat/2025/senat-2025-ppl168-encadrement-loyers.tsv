@@ -1,0 +1,8 @@
+lieu	position	valeur	facteur	tags
+p005	*			calcul:part dispositif:encadrement-des-loyers exercice:2025 grandeur:annonces-de-location situation:loyer-superieur-au-loyer-de-reference-majore statut:realisation statut-d-occupation:locataire-du-parc-prive
+p005	Aujourd’hui, [32 %] des loyers dépassent	32		territoire:villes-ou-les-loyers-sont-encadres
+p005	Lille, pionnières, se stabilisent à [31 %]	31		territoire:lille
+p005	Paris et Lille, pionnières, se stabilisent à [31 %]	31		territoire:paris
+p005	[12 %] d’annonces au-dessus des plafonds à Montpellier	12		territoire:montpellier
+p005	[24 %] à Lyon–Villeurbanne	24		territoire:lyon-et-villeurbanne
+p005	[25 %] à Bordeaux	25		territoire:bordeaux

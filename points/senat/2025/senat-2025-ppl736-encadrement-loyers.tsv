@@ -1,0 +1,9 @@
+lieu	position	valeur	facteur	tags
+p005	*			calcul:part dispositif:encadrement-des-loyers exercice:2024 grandeur:annonces-de-location situation:loyer-superieur-au-loyer-de-reference-majore statut:realisation statut-d-occupation:locataire-du-parc-prive
+p005	Bordeaux ([26 %])	26		territoire:bordeaux
+p005	Est-Ensemble ([25 %])	25		territoire:est-ensemble
+p005	Lille ([32 %])	32		territoire:lille
+p005	Lyon-Villeurbanne ([29 %])	29		territoire:lyon-et-villeurbanne
+p005	Montpellier ([14 %])	14		territoire:montpellier
+p005	villes analysées, [28 %] des annonces	28		territoire:villes-ou-les-loyers-sont-encadres
+p005	À Paris, [30 %] des annonces	30		territoire:paris

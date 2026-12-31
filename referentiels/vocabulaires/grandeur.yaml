@@ -755,3 +755,22 @@ valeurs:
   prises-en-charge:
     nom: "Créances prises en charge"
     # ce que le comptable public doit recouvrer dans l'année
+  emmenagements:
+    nom: "Emménagements (nouveaux locataires)"
+    # relocations et premières locations de l'année, loyer du bail signé
+  baux-soumis-a-l-encadrement:
+    nom: "Baux soumis à l'encadrement des loyers"
+    # emménagements de l'année et baux arrivant à échéance, quel que soit leur loyer ; `emmenagements` ne compte que les
+    # nouveaux locataires, `logements` tout le parc loué
+  annonces-de-location:
+    nom: "Annonces de location"
+    # le loyer demandé, pas celui du bail signé
+  loyer:
+    nom: "Loyer hors charges"
+    # en euros par mois (`euro`) ou en euros par mètre carré et par mois (`euro-par-metre-carre`)
+  indice-des-loyers:
+    nom: "Indice des loyers à parc comparable (base 100 en 1987)"
+  indice-de-reference-des-loyers:
+    nom: "Indice de référence des loyers (IRL), raccordé à l'indice du coût de la construction (base 100 en 1987)"
+  indice-du-cout-de-la-construction:
+    nom: "Indice du coût de la construction (ICC, base 100 en 1987)"

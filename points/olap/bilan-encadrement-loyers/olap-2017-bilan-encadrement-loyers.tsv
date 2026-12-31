@@ -1,0 +1,13 @@
+lieu	position	valeur	facteur	tags
+*	*			calcul:part dispositif:encadrement-des-loyers grandeur:emmenagements statut:realisation statut-d-occupation:locataire-du-parc-prive territoire:paris
+p002	(23 % en 2016 et [26 %] en 2015)	26		exercice:2015 situation:loyer-superieur-au-loyer-de-reference-majore
+p002	([23 %] en 2016 et 26	23		exercice:2016 situation:loyer-superieur-au-loyer-de-reference-majore
+p002	[77 %] des emménagements se sont conclus en 2017	77		exercice:2017 situation:loyer-entre-les-loyers-de-reference-minore-et-majore
+p002	contre [74 %] en 2016 et	74		exercice:2016 situation:loyer-entre-les-loyers-de-reference-minore-et-majore
+p002	en 2016 et [73 %] en 2015	73		exercice:2015 situation:loyer-entre-les-loyers-de-reference-minore-et-majore
+p002	et [2 %] en dessous du plancher	2		exercice:2017 situation:loyer-inferieur-au-loyer-de-reference-minore
+p002	tandis que [21 %] se sont loués	21		exercice:2017 situation:loyer-superieur-au-loyer-de-reference-majore
+p004	*			situation:loyer-superieur-au-loyer-de-reference-majore
+p004	en 2015 à [23 %] en 2016	23		exercice:2016
+p004	en 2016 et [21 %] en 2017	21		exercice:2017
+p004	est en effet passée de [26 %] en 2015	26		exercice:2015
